@@ -13,13 +13,13 @@
     <RepositoryUrl>https://github.com/LogicAndTrick/sledge-formats</RepositoryUrl>
     <RepositoryType>Git</RepositoryType>
     <PackageTags>half-life quake source valve wad vtf</PackageTags>
-    <PackageReleaseNotes>Update ImageSharp version (again)</PackageReleaseNotes>
-    <Version>1.0.3</Version>
+    <PackageReleaseNotes>Update ImageSharp version (yet again)</PackageReleaseNotes>
+    <Version>1.0.4</Version>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="BCnEncoder.Net.ImageSharp" Version="1.1.3" />
-    <PackageReference Include="SixLabors.ImageSharp" Version="4.1.0" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="4.1.4" />
   </ItemGroup>
 
   <ItemGroup>
